@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <product id="P001">
+    <name>Wireless Headphones</name>
+    <category>Electronics</category>
+    <price currency="USD">79.99</price>
+    <stock>250</stock>
+    <rating>4.5</rating>
+  </product>
+  <product id="P002">
+    <name>Ergonomic Office Chair</name>
+    <category>Furniture</category>
+    <price currency="USD">349.99</price>
+    <stock>45</stock>
+    <rating>4.8</rating>
+  </product>
+  <product id="P003">
+    <name>4K Monitor</name>
+    <category>Electronics</category>
+    <price currency="USD">499.99</price>
+    <stock>120</stock>
+    <rating>4.7</rating>
+  </product>
+  <product id="P004">
+    <name>Standing Desk</name>
+    <category>Furniture</category>
+    <price currency="USD">599.99</price>
+    <stock>30</stock>
+    <rating>4.6</rating>
+  </product>
+</catalog>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order id="O001" status="completed">
+    <customer>John Doe</customer>
+    <date>2024-01-15</date>
+    <items>
+      <item productId="P001" quantity="2">Wireless Headphones</item>
+      <item productId="P003" quantity="1">4K Monitor</item>
+    </items>
+    <total currency="USD">659.97</total>
+  </order>
+  <order id="O002" status="pending">
+    <customer>Jane Smith</customer>
+    <date>2024-01-22</date>
+    <items>
+      <item productId="P002" quantity="1">Ergonomic Office Chair</item>
+    </items>
+    <total currency="USD">349.99</total>
+  </order>
+  <order id="O003" status="shipped">
+    <customer>Mike Davis</customer>
+    <date>2024-01-25</date>
+    <items>
+      <item productId="P004" quantity="1">Standing Desk</item>
+      <item productId="P001" quantity="1">Wireless Headphones</item>
+    </items>
+    <total currency="USD">679.98</total>
+  </order>
+  <order id="O004" status="pending">
+    <customer>Sarah Wilson</customer>
+    <date>2024-01-28</date>
+    <items>
+      <item productId="P003" quantity="2">4K Monitor</item>
+    </items>
+    <total currency="USD">999.98</total>
+  </order>
+</orders>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<organization name="TechCorp Inc.">
+  <employee id="E001">
+    <name>Alice Johnson</name>
+    <department>Engineering</department>
+    <role>Senior Developer</role>
+    <email>alice.johnson@techcorp.com</email>
+    <salary currency="USD">120000</salary>
+    <startDate>2019-03-15</startDate>
+  </employee>
+  <employee id="E002">
+    <name>Bob Smith</name>
+    <department>Marketing</department>
+    <role>Marketing Manager</role>
+    <email>bob.smith@techcorp.com</email>
+    <salary currency="USD">95000</salary>
+    <startDate>2020-07-01</startDate>
+  </employee>
+  <employee id="E003">
+    <name>Carol White</name>
+    <department>Engineering</department>
+    <role>DevOps Engineer</role>
+    <email>carol.white@techcorp.com</email>
+    <salary currency="USD">110000</salary>
+    <startDate>2021-01-10</startDate>
+  </employee>
+  <employee id="E004">
+    <name>David Brown</name>
+    <department>Finance</department>
+    <role>Financial Analyst</role>
+    <email>david.brown@techcorp.com</email>
+    <salary currency="USD">88000</salary>
+    <startDate>2018-11-20</startDate>
+  </employee>
+</organization>
